@@ -8,6 +8,17 @@ A modern lightweight web player with responsive desktop/mobile layouts backed by
 
 The current implementation depends on upstream music-service availability and authorization. Only play or download audio you have the rights to use. This documentation review did not call a music service, play/download media, or deploy the site.
 
+## Understand the player in 60 seconds
+
+Open a Solara instance you are authorized to use and walk through the interface. Use only audio you have permission to play, or inspect the empty UI when no authorized upstream service is configured. A free API does not establish audio rights.
+
+1. The search box is for songs, artists, or albums; the available provider may return entries to add.
+2. Add an authorized test entry to the queue and use play/pause. Lyrics and cover colors depend on the available metadata.
+3. Switch between queue and favorites. Use the export control to save the JSON, then import it in a **test browser profile** to check whether the list can be restored.
+4. Transport and quality controls depend on what the actual source provides; mobile users can inspect the portrait layout.
+
+If the UI loads but search or playback fails, distinguish frontend load, password access, authorization, and upstream availability. Do not clear localStorage or switch sources as the first step. Export important queue and favorites data first.
+
 ## Features
 
 - Light and dark glass-style themes, including colors derived from current cover art.
